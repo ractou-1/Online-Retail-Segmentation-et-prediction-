@@ -47,8 +47,6 @@ rfm = df.groupby("CustomerID").agg(
     Monetary=("LineTotal", "sum"),
 ).reset_index()
 
-# Explication simple de ce que chaque colonne veut dire, pour te la répéter
-# facilement en entretien :
 #   Recency   = nombre de jours depuis le dernier achat (plus petit = mieux)
 #   Frequency = nombre de commandes distinctes passées (plus grand = mieux)
 #   Monetary  = somme totale dépensée sur toute la période (plus grand = mieux)
