@@ -68,11 +68,6 @@ print("\n--- Profil moyen de chaque segment ---")
 print(profil_segments)
 
 # 6. Nommage des segments
-# IMPORTANT : les numéros de segment (0, 1, 2, 3) sortent dans un ordre
-# arbitraire à chaque exécution. Regarde le tableau "profil_segments"
-# affiché ci-dessus et adapte le dictionnaire ci-dessous en conséquence
-# avant de continuer (ex. le segment avec la plus petite Récence et le plus
-# gros Montant est probablement tes "clients fidèles").
 
 noms_segments = {
     0: "Clients occasionnels", #Clients avec des fréquences moyennes
